@@ -2,49 +2,49 @@
   {
     "borough": "Staten Island",
     "region": "NYC",
-    "two_months_ago": "268",
-    "three_months_ago": "223",
-    "num_increase": "45",
-    "percent_increase": "20"
-  },
-  {
-    "borough": "Bronx",
-    "region": "NYC",
-    "two_months_ago": "3916",
-    "three_months_ago": "3520",
-    "num_increase": "396",
-    "percent_increase": "11"
+    "two_months_ago": "309",
+    "three_months_ago": "268",
+    "num_increase": "41",
+    "percent_increase": "15"
   },
   {
     "borough": "Outside NYC",
     "region": "Outside NYC",
-    "two_months_ago": "4592",
-    "three_months_ago": "4351",
-    "num_increase": "241",
-    "percent_increase": "6"
-  },
-  {
-    "borough": "Queens",
-    "region": "NYC",
-    "two_months_ago": "1928",
-    "three_months_ago": "1826",
-    "num_increase": "102",
-    "percent_increase": "6"
+    "two_months_ago": "4956",
+    "three_months_ago": "4592",
+    "num_increase": "364",
+    "percent_increase": "8"
   },
   {
     "borough": "Brooklyn",
     "region": "NYC",
-    "two_months_ago": "3021",
-    "three_months_ago": "3015",
-    "num_increase": "6",
-    "percent_increase": "0"
+    "two_months_ago": "3177",
+    "three_months_ago": "3021",
+    "num_increase": "156",
+    "percent_increase": "5"
   },
   {
     "borough": "Manhattan",
     "region": "NYC",
-    "two_months_ago": "2146",
-    "three_months_ago": "2264",
-    "num_increase": "-118",
+    "two_months_ago": "2255",
+    "three_months_ago": "2146",
+    "num_increase": "109",
+    "percent_increase": "5"
+  },
+  {
+    "borough": "Queens",
+    "region": "NYC",
+    "two_months_ago": "1946",
+    "three_months_ago": "1928",
+    "num_increase": "18",
+    "percent_increase": "1"
+  },
+  {
+    "borough": "Bronx",
+    "region": "NYC",
+    "two_months_ago": "3737",
+    "three_months_ago": "3916",
+    "num_increase": "-179",
     "percent_increase": "-5"
   }
 ]
