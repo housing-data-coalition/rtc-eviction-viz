@@ -161,13 +161,13 @@
   },
   {
     "day": "2019-01-17T05:00:00.000Z",
-    "nyc_holdover_filings": 110,
-    "nyc_holdover_res_filings": 99,
+    "nyc_holdover_filings": 109,
+    "nyc_holdover_res_filings": 98,
     "nyc_nonpay_filings": 824,
     "nyc_nonpay_res_filings": 788,
     "outside_nyc_holdover_filings": 27,
     "outside_nyc_nonpay_filings": 163,
-    "total_filings": 1124
+    "total_filings": 1123
   },
   {
     "day": "2019-01-18T05:00:00.000Z",
@@ -19345,9 +19345,9 @@
     "nyc_holdover_res_filings": 92,
     "nyc_nonpay_filings": 383,
     "nyc_nonpay_res_filings": 366,
-    "outside_nyc_holdover_filings": 57,
+    "outside_nyc_holdover_filings": 55,
     "outside_nyc_nonpay_filings": 107,
-    "total_filings": 646
+    "total_filings": 644
   },
   {
     "day": "2024-04-19T04:00:00.000Z",
@@ -25563,11 +25563,11 @@
     "day": "2025-12-31T05:00:00.000Z",
     "nyc_holdover_filings": 54,
     "nyc_holdover_res_filings": 52,
-    "nyc_nonpay_filings": 351,
-    "nyc_nonpay_res_filings": 345,
+    "nyc_nonpay_filings": 350,
+    "nyc_nonpay_res_filings": 344,
     "outside_nyc_holdover_filings": 23,
     "outside_nyc_nonpay_filings": 98,
-    "total_filings": 526
+    "total_filings": 525
   },
   {
     "day": "2026-01-01T05:00:00.000Z",
@@ -25904,7 +25904,7 @@
     "nyc_holdover_filings": 113,
     "nyc_holdover_res_filings": 102,
     "nyc_nonpay_filings": 301,
-    "nyc_nonpay_res_filings": 280,
+    "nyc_nonpay_res_filings": 279,
     "outside_nyc_holdover_filings": 62,
     "outside_nyc_nonpay_filings": 212,
     "total_filings": 688
@@ -26201,10 +26201,10 @@
   },
   {
     "day": "2026-03-05T05:00:00.000Z",
-    "nyc_holdover_filings": 124,
-    "nyc_holdover_res_filings": 119,
-    "nyc_nonpay_filings": 346,
-    "nyc_nonpay_res_filings": 325,
+    "nyc_holdover_filings": 123,
+    "nyc_holdover_res_filings": 118,
+    "nyc_nonpay_filings": 347,
+    "nyc_nonpay_res_filings": 326,
     "outside_nyc_holdover_filings": 39,
     "outside_nyc_nonpay_filings": 159,
     "total_filings": 668
@@ -26901,9 +26901,9 @@
   },
   {
     "day": "2026-05-14T04:00:00.000Z",
-    "nyc_holdover_filings": 98,
+    "nyc_holdover_filings": 99,
     "nyc_holdover_res_filings": 93,
-    "nyc_nonpay_filings": 323,
+    "nyc_nonpay_filings": 322,
     "nyc_nonpay_res_filings": 300,
     "outside_nyc_holdover_filings": 42,
     "outside_nyc_nonpay_filings": 127,
@@ -28154,7 +28154,7 @@
     "nyc_holdover_filings": 77,
     "nyc_holdover_res_filings": 74,
     "nyc_nonpay_filings": 459,
-    "nyc_nonpay_res_filings": 443,
+    "nyc_nonpay_res_filings": 442,
     "outside_nyc_holdover_filings": 46,
     "outside_nyc_nonpay_filings": 163,
     "total_filings": 745
@@ -28361,10 +28361,10 @@
   },
   {
     "day": "2026-10-07T04:00:00.000Z",
-    "nyc_holdover_filings": 106,
-    "nyc_holdover_res_filings": 100,
-    "nyc_nonpay_filings": 463,
-    "nyc_nonpay_res_filings": 457,
+    "nyc_holdover_filings": 107,
+    "nyc_holdover_res_filings": 101,
+    "nyc_nonpay_filings": 462,
+    "nyc_nonpay_res_filings": 456,
     "outside_nyc_holdover_filings": 26,
     "outside_nyc_nonpay_filings": 159,
     "total_filings": 754
@@ -28504,7 +28504,7 @@
     "nyc_holdover_filings": 51,
     "nyc_holdover_res_filings": 49,
     "nyc_nonpay_filings": 398,
-    "nyc_nonpay_res_filings": 379,
+    "nyc_nonpay_res_filings": 378,
     "outside_nyc_holdover_filings": 34,
     "outside_nyc_nonpay_filings": 183,
     "total_filings": 666
@@ -28523,11 +28523,11 @@
     "day": "2026-10-23T04:00:00.000Z",
     "nyc_holdover_filings": 78,
     "nyc_holdover_res_filings": 76,
-    "nyc_nonpay_filings": 379,
-    "nyc_nonpay_res_filings": 356,
+    "nyc_nonpay_filings": 380,
+    "nyc_nonpay_res_filings": 357,
     "outside_nyc_holdover_filings": 33,
     "outside_nyc_nonpay_filings": 178,
-    "total_filings": 668
+    "total_filings": 669
   },
   {
     "day": "2026-10-24T04:00:00.000Z",
@@ -28625,9 +28625,9 @@
     "nyc_holdover_res_filings": 153,
     "nyc_nonpay_filings": 448,
     "nyc_nonpay_res_filings": 425,
-    "outside_nyc_holdover_filings": 50,
-    "outside_nyc_nonpay_filings": 210,
-    "total_filings": 870
+    "outside_nyc_holdover_filings": 51,
+    "outside_nyc_nonpay_filings": 227,
+    "total_filings": 888
   },
   {
     "day": "2026-11-03T05:00:00.000Z",
@@ -28655,9 +28655,9 @@
     "nyc_holdover_res_filings": 178,
     "nyc_nonpay_filings": 342,
     "nyc_nonpay_res_filings": 331,
-    "outside_nyc_holdover_filings": 37,
-    "outside_nyc_nonpay_filings": 143,
-    "total_filings": 707
+    "outside_nyc_holdover_filings": 40,
+    "outside_nyc_nonpay_filings": 150,
+    "total_filings": 717
   },
   {
     "day": "2026-11-06T05:00:00.000Z",
@@ -28665,9 +28665,9 @@
     "nyc_holdover_res_filings": 100,
     "nyc_nonpay_filings": 309,
     "nyc_nonpay_res_filings": 279,
-    "outside_nyc_holdover_filings": 51,
-    "outside_nyc_nonpay_filings": 228,
-    "total_filings": 709
+    "outside_nyc_holdover_filings": 56,
+    "outside_nyc_nonpay_filings": 226,
+    "total_filings": 712
   },
   {
     "day": "2026-11-07T05:00:00.000Z",
@@ -28691,33 +28691,33 @@
   },
   {
     "day": "2026-11-09T05:00:00.000Z",
-    "nyc_holdover_filings": 104,
-    "nyc_holdover_res_filings": 95,
+    "nyc_holdover_filings": 105,
+    "nyc_holdover_res_filings": 96,
     "nyc_nonpay_filings": 312,
     "nyc_nonpay_res_filings": 280,
-    "outside_nyc_holdover_filings": 53,
-    "outside_nyc_nonpay_filings": 164,
-    "total_filings": 633
+    "outside_nyc_holdover_filings": 55,
+    "outside_nyc_nonpay_filings": 166,
+    "total_filings": 638
   },
   {
     "day": "2026-11-10T05:00:00.000Z",
     "nyc_holdover_filings": 114,
     "nyc_holdover_res_filings": 105,
-    "nyc_nonpay_filings": 401,
-    "nyc_nonpay_res_filings": 382,
-    "outside_nyc_holdover_filings": 35,
-    "outside_nyc_nonpay_filings": 191,
-    "total_filings": 741
+    "nyc_nonpay_filings": 402,
+    "nyc_nonpay_res_filings": 383,
+    "outside_nyc_holdover_filings": 39,
+    "outside_nyc_nonpay_filings": 192,
+    "total_filings": 747
   },
   {
     "day": "2026-11-11T05:00:00.000Z",
     "nyc_holdover_filings": 67,
     "nyc_holdover_res_filings": 59,
-    "nyc_nonpay_filings": 404,
-    "nyc_nonpay_res_filings": 391,
+    "nyc_nonpay_filings": 405,
+    "nyc_nonpay_res_filings": 392,
     "outside_nyc_holdover_filings": 4,
     "outside_nyc_nonpay_filings": 20,
-    "total_filings": 495
+    "total_filings": 496
   },
   {
     "day": "2026-11-12T05:00:00.000Z",
@@ -28725,9 +28725,9 @@
     "nyc_holdover_res_filings": 73,
     "nyc_nonpay_filings": 367,
     "nyc_nonpay_res_filings": 356,
-    "outside_nyc_holdover_filings": 41,
-    "outside_nyc_nonpay_filings": 195,
-    "total_filings": 681
+    "outside_nyc_holdover_filings": 42,
+    "outside_nyc_nonpay_filings": 198,
+    "total_filings": 685
   },
   {
     "day": "2026-11-13T05:00:00.000Z",
@@ -28735,9 +28735,9 @@
     "nyc_holdover_res_filings": 75,
     "nyc_nonpay_filings": 335,
     "nyc_nonpay_res_filings": 317,
-    "outside_nyc_holdover_filings": 36,
-    "outside_nyc_nonpay_filings": 194,
-    "total_filings": 648
+    "outside_nyc_holdover_filings": 41,
+    "outside_nyc_nonpay_filings": 197,
+    "total_filings": 656
   },
   {
     "day": "2026-11-14T05:00:00.000Z",
@@ -28763,140 +28763,150 @@
     "day": "2026-11-16T05:00:00.000Z",
     "nyc_holdover_filings": 62,
     "nyc_holdover_res_filings": 59,
-    "nyc_nonpay_filings": 472,
-    "nyc_nonpay_res_filings": 463,
-    "outside_nyc_holdover_filings": 28,
-    "outside_nyc_nonpay_filings": 198,
-    "total_filings": 760
+    "nyc_nonpay_filings": 474,
+    "nyc_nonpay_res_filings": 465,
+    "outside_nyc_holdover_filings": 30,
+    "outside_nyc_nonpay_filings": 218,
+    "total_filings": 784
   },
   {
     "day": "2026-11-17T05:00:00.000Z",
-    "nyc_holdover_filings": 94,
-    "nyc_holdover_res_filings": 91,
-    "nyc_nonpay_filings": 528,
-    "nyc_nonpay_res_filings": 506,
-    "outside_nyc_holdover_filings": 51,
-    "outside_nyc_nonpay_filings": 292,
-    "total_filings": 965
+    "nyc_holdover_filings": 96,
+    "nyc_holdover_res_filings": 93,
+    "nyc_nonpay_filings": 529,
+    "nyc_nonpay_res_filings": 507,
+    "outside_nyc_holdover_filings": 53,
+    "outside_nyc_nonpay_filings": 303,
+    "total_filings": 981
   },
   {
     "day": "2026-11-18T05:00:00.000Z",
     "nyc_holdover_filings": 88,
     "nyc_holdover_res_filings": 85,
-    "nyc_nonpay_filings": 438,
-    "nyc_nonpay_res_filings": 417,
-    "outside_nyc_holdover_filings": 30,
-    "outside_nyc_nonpay_filings": 169,
-    "total_filings": 725
+    "nyc_nonpay_filings": 440,
+    "nyc_nonpay_res_filings": 419,
+    "outside_nyc_holdover_filings": 34,
+    "outside_nyc_nonpay_filings": 173,
+    "total_filings": 735
   },
   {
     "day": "2026-11-19T05:00:00.000Z",
     "nyc_holdover_filings": 119,
     "nyc_holdover_res_filings": 115,
-    "nyc_nonpay_filings": 508,
-    "nyc_nonpay_res_filings": 488,
-    "outside_nyc_holdover_filings": 27,
-    "outside_nyc_nonpay_filings": 128,
-    "total_filings": 782
+    "nyc_nonpay_filings": 537,
+    "nyc_nonpay_res_filings": 516,
+    "outside_nyc_holdover_filings": 26,
+    "outside_nyc_nonpay_filings": 132,
+    "total_filings": 814
   },
   {
     "day": "2026-11-20T05:00:00.000Z",
-    "nyc_holdover_filings": 86,
-    "nyc_holdover_res_filings": 85,
-    "nyc_nonpay_filings": 320,
-    "nyc_nonpay_res_filings": 309,
-    "outside_nyc_holdover_filings": 21,
-    "outside_nyc_nonpay_filings": 140,
-    "total_filings": 567
+    "nyc_holdover_filings": 93,
+    "nyc_holdover_res_filings": 92,
+    "nyc_nonpay_filings": 380,
+    "nyc_nonpay_res_filings": 368,
+    "outside_nyc_holdover_filings": 30,
+    "outside_nyc_nonpay_filings": 159,
+    "total_filings": 662
   },
   {
     "day": "2026-11-21T05:00:00.000Z",
     "nyc_holdover_filings": 0,
     "nyc_holdover_res_filings": 0,
-    "nyc_nonpay_filings": 100,
-    "nyc_nonpay_res_filings": 100,
+    "nyc_nonpay_filings": 122,
+    "nyc_nonpay_res_filings": 122,
     "outside_nyc_holdover_filings": 0,
     "outside_nyc_nonpay_filings": 6,
-    "total_filings": 106
+    "total_filings": 128
   },
   {
     "day": "2026-11-22T05:00:00.000Z",
-    "nyc_holdover_filings": 7,
-    "nyc_holdover_res_filings": 6,
-    "nyc_nonpay_filings": 84,
-    "nyc_nonpay_res_filings": 84,
+    "nyc_holdover_filings": 8,
+    "nyc_holdover_res_filings": 7,
+    "nyc_nonpay_filings": 203,
+    "nyc_nonpay_res_filings": 203,
     "outside_nyc_holdover_filings": 1,
-    "outside_nyc_nonpay_filings": 3,
-    "total_filings": 95
+    "outside_nyc_nonpay_filings": 4,
+    "total_filings": 216
   },
   {
     "day": "2026-11-23T05:00:00.000Z",
-    "nyc_holdover_filings": 76,
-    "nyc_holdover_res_filings": 75,
-    "nyc_nonpay_filings": 320,
-    "nyc_nonpay_res_filings": 307,
-    "outside_nyc_holdover_filings": 37,
-    "outside_nyc_nonpay_filings": 190,
-    "total_filings": 623
+    "nyc_holdover_filings": 102,
+    "nyc_holdover_res_filings": 98,
+    "nyc_nonpay_filings": 511,
+    "nyc_nonpay_res_filings": 488,
+    "outside_nyc_holdover_filings": 43,
+    "outside_nyc_nonpay_filings": 201,
+    "total_filings": 857
   },
   {
     "day": "2026-11-24T05:00:00.000Z",
-    "nyc_holdover_filings": 27,
-    "nyc_holdover_res_filings": 26,
-    "nyc_nonpay_filings": 359,
-    "nyc_nonpay_res_filings": 342,
-    "outside_nyc_holdover_filings": 19,
-    "outside_nyc_nonpay_filings": 116,
-    "total_filings": 521
+    "nyc_holdover_filings": 54,
+    "nyc_holdover_res_filings": 52,
+    "nyc_nonpay_filings": 547,
+    "nyc_nonpay_res_filings": 521,
+    "outside_nyc_holdover_filings": 27,
+    "outside_nyc_nonpay_filings": 140,
+    "total_filings": 768
   },
   {
     "day": "2026-11-25T05:00:00.000Z",
-    "nyc_holdover_filings": 18,
-    "nyc_holdover_res_filings": 18,
-    "nyc_nonpay_filings": 120,
-    "nyc_nonpay_res_filings": 117,
-    "outside_nyc_holdover_filings": 16,
-    "outside_nyc_nonpay_filings": 100,
-    "total_filings": 254
+    "nyc_holdover_filings": 27,
+    "nyc_holdover_res_filings": 25,
+    "nyc_nonpay_filings": 290,
+    "nyc_nonpay_res_filings": 285,
+    "outside_nyc_holdover_filings": 28,
+    "outside_nyc_nonpay_filings": 137,
+    "total_filings": 482
   },
   {
     "day": "2026-11-26T05:00:00.000Z",
     "nyc_holdover_filings": 0,
     "nyc_holdover_res_filings": 0,
-    "nyc_nonpay_filings": 6,
-    "nyc_nonpay_res_filings": 6,
+    "nyc_nonpay_filings": 20,
+    "nyc_nonpay_res_filings": 20,
     "outside_nyc_holdover_filings": 0,
     "outside_nyc_nonpay_filings": 0,
-    "total_filings": 6
+    "total_filings": 20
   },
   {
     "day": "2026-11-27T05:00:00.000Z",
-    "nyc_holdover_filings": 6,
-    "nyc_holdover_res_filings": 6,
-    "nyc_nonpay_filings": 9,
-    "nyc_nonpay_res_filings": 9,
-    "outside_nyc_holdover_filings": 4,
-    "outside_nyc_nonpay_filings": 11,
-    "total_filings": 30
+    "nyc_holdover_filings": 13,
+    "nyc_holdover_res_filings": 12,
+    "nyc_nonpay_filings": 50,
+    "nyc_nonpay_res_filings": 50,
+    "outside_nyc_holdover_filings": 5,
+    "outside_nyc_nonpay_filings": 32,
+    "total_filings": 100
   },
   {
     "day": "2026-11-28T05:00:00.000Z",
-    "nyc_holdover_filings": 0,
-    "nyc_holdover_res_filings": 0,
-    "nyc_nonpay_filings": 0,
-    "nyc_nonpay_res_filings": 0,
+    "nyc_holdover_filings": 2,
+    "nyc_holdover_res_filings": 2,
+    "nyc_nonpay_filings": 40,
+    "nyc_nonpay_res_filings": 35,
     "outside_nyc_holdover_filings": 0,
-    "outside_nyc_nonpay_filings": 0,
-    "total_filings": 0
+    "outside_nyc_nonpay_filings": 2,
+    "total_filings": 44
   },
   {
     "day": "2026-11-29T05:00:00.000Z",
-    "nyc_holdover_filings": 0,
-    "nyc_holdover_res_filings": 0,
-    "nyc_nonpay_filings": 0,
-    "nyc_nonpay_res_filings": 0,
+    "nyc_holdover_filings": 4,
+    "nyc_holdover_res_filings": 4,
+    "nyc_nonpay_filings": 27,
+    "nyc_nonpay_res_filings": 26,
     "outside_nyc_holdover_filings": 0,
     "outside_nyc_nonpay_filings": 0,
-    "total_filings": 0
+    "total_filings": 31
+  },
+  {
+    "day": "2026-11-30T05:00:00.000Z",
+    "nyc_holdover_filings": 57,
+    "nyc_holdover_res_filings": 56,
+    "nyc_nonpay_filings": 263,
+    "nyc_nonpay_res_filings": 250,
+    "outside_nyc_holdover_filings": 11,
+    "outside_nyc_nonpay_filings": 102,
+    "total_filings": 433
   }
 ]
