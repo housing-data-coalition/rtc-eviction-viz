@@ -28918,5 +28918,15 @@
     "outside_nyc_holdover_filings": 42,
     "outside_nyc_nonpay_filings": 105,
     "total_filings": 626
+  },
+  {
+    "day": "2026-12-02T05:00:00.000Z",
+    "nyc_holdover_filings": 85,
+    "nyc_holdover_res_filings": 81,
+    "nyc_nonpay_filings": 244,
+    "nyc_nonpay_res_filings": 227,
+    "outside_nyc_holdover_filings": 43,
+    "outside_nyc_nonpay_filings": 124,
+    "total_filings": 496
   }
 ]
