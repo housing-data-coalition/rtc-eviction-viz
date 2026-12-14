@@ -10,9 +10,9 @@
   {
     "borough": "Outside NYC",
     "region": "Outside NYC",
-    "two_months_ago": "4956",
+    "two_months_ago": "4957",
     "three_months_ago": "4592",
-    "num_increase": "364",
+    "num_increase": "365",
     "percent_increase": "8"
   },
   {
@@ -27,24 +27,24 @@
     "borough": "Manhattan",
     "region": "NYC",
     "two_months_ago": "2255",
-    "three_months_ago": "2146",
-    "num_increase": "109",
+    "three_months_ago": "2147",
+    "num_increase": "108",
     "percent_increase": "5"
   },
   {
     "borough": "Queens",
     "region": "NYC",
-    "two_months_ago": "1946",
+    "two_months_ago": "1947",
     "three_months_ago": "1928",
-    "num_increase": "18",
+    "num_increase": "19",
     "percent_increase": "1"
   },
   {
     "borough": "Bronx",
     "region": "NYC",
-    "two_months_ago": "3737",
+    "two_months_ago": "3738",
     "three_months_ago": "3916",
-    "num_increase": "-179",
+    "num_increase": "-178",
     "percent_increase": "-5"
   }
 ]
