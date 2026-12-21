@@ -1,6 +1,6 @@
 [
   {
-    "count": 70839,
+    "count": 70678,
     "borough": "Bronx",
     "timeBucket": "Issued Pandemic"
   },
@@ -10,17 +10,17 @@
     "timeBucket": "Issued Prepandemic"
   },
   {
-    "count": 50921,
+    "count": 51095,
     "borough": "Brooklyn",
     "timeBucket": "Issued Pandemic"
   },
   {
-    "count": 3706,
+    "count": 3705,
     "borough": "Brooklyn",
     "timeBucket": "Issued Prepandemic"
   },
   {
-    "count": 35368,
+    "count": 35296,
     "borough": "Manhattan",
     "timeBucket": "Issued Pandemic"
   },
@@ -30,7 +30,7 @@
     "timeBucket": "Issued Prepandemic"
   },
   {
-    "count": 25799,
+    "count": 25726,
     "borough": "Queens",
     "timeBucket": "Issued Pandemic"
   },
