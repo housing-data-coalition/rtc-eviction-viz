@@ -1,50 +1,50 @@
 [
   {
-    "borough": "Staten Island",
-    "region": "NYC",
-    "two_months_ago": "309",
-    "three_months_ago": "268",
-    "num_increase": "41",
-    "percent_increase": "15"
-  },
-  {
-    "borough": "Outside NYC",
-    "region": "Outside NYC",
-    "two_months_ago": "4958",
-    "three_months_ago": "4591",
-    "num_increase": "367",
-    "percent_increase": "8"
-  },
-  {
-    "borough": "Brooklyn",
-    "region": "NYC",
-    "two_months_ago": "3181",
-    "three_months_ago": "3025",
-    "num_increase": "156",
-    "percent_increase": "5"
-  },
-  {
     "borough": "Manhattan",
     "region": "NYC",
-    "two_months_ago": "2255",
-    "three_months_ago": "2148",
-    "num_increase": "107",
-    "percent_increase": "5"
+    "two_months_ago": "2190",
+    "three_months_ago": "2255",
+    "num_increase": "-65",
+    "percent_increase": "-3"
   },
   {
     "borough": "Queens",
     "region": "NYC",
-    "two_months_ago": "1947",
-    "three_months_ago": "1928",
-    "num_increase": "19",
-    "percent_increase": "1"
+    "two_months_ago": "1836",
+    "three_months_ago": "1947",
+    "num_increase": "-111",
+    "percent_increase": "-6"
   },
   {
     "borough": "Bronx",
     "region": "NYC",
-    "two_months_ago": "3738",
-    "three_months_ago": "3917",
-    "num_increase": "-179",
-    "percent_increase": "-5"
+    "two_months_ago": "3491",
+    "three_months_ago": "3738",
+    "num_increase": "-247",
+    "percent_increase": "-7"
+  },
+  {
+    "borough": "Brooklyn",
+    "region": "NYC",
+    "two_months_ago": "2876",
+    "three_months_ago": "3181",
+    "num_increase": "-305",
+    "percent_increase": "-10"
+  },
+  {
+    "borough": "Outside NYC",
+    "region": "Outside NYC",
+    "two_months_ago": "4095",
+    "three_months_ago": "4958",
+    "num_increase": "-863",
+    "percent_increase": "-17"
+  },
+  {
+    "borough": "Staten Island",
+    "region": "NYC",
+    "two_months_ago": "220",
+    "three_months_ago": "309",
+    "num_increase": "-89",
+    "percent_increase": "-29"
   }
 ]

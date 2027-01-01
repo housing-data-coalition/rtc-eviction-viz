@@ -1,7 +1,7 @@
 borough,region,two_months_ago,three_months_ago,num_increase,percent_increase
-Staten Island,NYC,309,268,41,15
-Outside NYC,Outside NYC,4958,4591,367,8
-Brooklyn,NYC,3181,3025,156,5
-Manhattan,NYC,2255,2148,107,5
-Queens,NYC,1947,1928,19,1
-Bronx,NYC,3738,3917,-179,-5
+Manhattan,NYC,2190,2255,-65,-3
+Queens,NYC,1836,1947,-111,-6
+Bronx,NYC,3491,3738,-247,-7
+Brooklyn,NYC,2876,3181,-305,-10
+Outside NYC,Outside NYC,4095,4958,-863,-17
+Staten Island,NYC,220,309,-89,-29
